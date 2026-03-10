@@ -1,3 +1,7 @@
 hii this for learning git 
 this is git second class 
 this is second file 
+
+
+making changes in second file for checking how git commit works
+
